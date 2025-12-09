@@ -1,0 +1,17 @@
+{
+  "name": "code_editor",
+  "version": "1.0.0",
+  "description": "",
+  "main": "code_editor.js",
+  "directories": {
+    "doc": "docs"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "codemirror": "^5.65.15"
+  }
+}
